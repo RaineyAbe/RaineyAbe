@@ -1,11 +1,10 @@
 ### Hello!
 
-- 🔭 I’m currently working on stereo image processing for snow depth estimation using Planet Lab's SkySat constellation.
-- 🌱 I’m building on my open science and research computing skills.
-- 🤔 I’m looking to collaborate on snow cover detection techniques in glacierized and mountainous areas.
+- 🌨 I am a research scientist in the Remote Sensing and GIS Center of Expertise at the Cold Regions Research and Engineering Center (CRREL).
+- 🔭 I’m currently working on stereo image processing for snow depth estimation and other fun snow and remote sensing topics.
+- 🌱 I’m building on my research computing and fiber optic sensing skills.
 - 🐈‍⬛ Ask me about my cat.
-- 🌨 I'm working with [Ellyn Enderlin](https://github.com/ellynenderlin) in the [CryoGARS lab](https://github.com/CryoGARS-Glaciology).
-- 📫 How to reach me: raineyaberle@u.boisestate.edu
+- 📫 How to reach me: Rainey.K.Aberle@erdc.dren.mil
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
